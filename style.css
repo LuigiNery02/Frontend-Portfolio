@@ -45,6 +45,12 @@ body{
 
 .titleHeader #title3{
     font-size: 4em;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.titleHeader #title4{
+    font-size: 4em;
     margin-bottom: 0.5em;
     margin-top: 0;
     margin-left: 0;
@@ -115,6 +121,8 @@ li a:hover, li a:focus{
     padding: 2em;
     padding: 0;
     padding-bottom: 5em;
+    display: flex;
+    flex-direction: column-reverse;
 }
 
 .portfolio .portfolioProjects{
@@ -136,10 +144,14 @@ li a:hover, li a:focus{
     height: auto;
 }
 
+.portfolio .portfolioGames {
+    display: flex;
+    justify-content: space-between; 
+}
+
 .portfolioGames img{
-    width: 50%;
+    width: 100%;
     height: auto;
-    align-items: center;
 }
 
 .portfolio a{
@@ -203,6 +215,11 @@ footer p {
         font-size: 2em;
     }
 
+    .titleHeader #title4{
+        text-align: center;
+        font-size: 2em;
+    }
+
     .titleHeader .lastLine{
         padding-top: 2em;
         text-align: center;
@@ -239,6 +256,7 @@ footer p {
     }
 
     .portfolio .portfolioGames {
+        flex-direction: column;
         margin-top: 2em;
         align-items: center;
     }
