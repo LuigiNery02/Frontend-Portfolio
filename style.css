@@ -1,273 +1,393 @@
-body{
-    background: linear-gradient(to right, #333333, #a8a8a8);
+:root {
+    --dark: #333333;
+    --muted: rgba(255, 255, 255, 0.6);
+    --icon-background: #9a9a9a;
+    --text-gray: #6b6b6b;
+    --page-padding: clamp(1.25rem, 6vw, 7.5rem);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     font-family: "Roboto Mono", monospace;
-    font-optical-sizing: auto;
     font-weight: 700;
-    font-style: normal;
-}
-
-.mainDiv{
-    display: flex;
-    justify-content: space-between;
-    padding-bottom: 15em;
-}
-
-.transition {
-    background: linear-gradient(45deg, white 50%, transparent 50%) left calc(50% + 0px) bottom no-repeat, linear-gradient(-45deg, white 50%, transparent 50%) left calc(50% - 0px) bottom no-repeat, url(../img/01.jpg);
-    height: 5em; 
-    width: 100%;
-}
-  
-
-.titleHeader{
-    margin-left: 7.5em;
-    margin-top: 7.5em;
     color: white;
-    display: inline-block;
-    width: 40%;
+    background-color: var(--dark);
 }
 
-.titleHeader #title1{
-    font-size: 2em;
-    margin-bottom: 0.5em;
-    margin-top: 0;
-    margin-left: 0;
-    margin-right: 0;
-    text-transform: uppercase;
-}
-
-.titleHeader #title2{
-    font-size: 4em;
-    margin: 0;
-    text-transform: uppercase;
-    
-}
-
-.titleHeader #title3{
-    font-size: 4em;
-    margin: 0;
-    text-transform: uppercase;
-}
-
-.titleHeader #title4{
-    font-size: 4em;
-    margin-bottom: 0.5em;
-    margin-top: 0;
-    margin-left: 0;
-    margin-right: 0;
-    text-transform: uppercase;
-}
-
-.titleHeader #p1{
-    margin: 0;
-    width: 50%;
-    text-align: left;
-    text-transform: uppercase;
-    font-size: 0.75em;
-}
-
-.lastLine{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.lastLine a img{
-    width: 4em;
-    height: 4em;
-    filter: contrast(40%);
-    transition: 0.2s;
-}
-
-.lastLine a:hover img, .lastLine a:focus img {
-    filter: contrast(100%);
-}
-
-
-.menu {
-    margin-top: 5em;
-    color: white;
-    margin-left: auto; 
-    margin-right: 10em;
-    border-left: 2px solid white;
-}
-
-ul p{
-    text-transform: uppercase;
-}
-
-li{
-    list-style-type: none;
-    margin-bottom: 0.5em;
-}
-
-li a{
-    text-decoration: none;
-    text-transform: uppercase;
-    color: black;
-    filter: contrast(25%);
-}
-
-li a:hover, li a:focus{
-    text-decoration: none;
-    text-transform: uppercase;
-    color: white;
-    filter: contrast(100%);
-}
-
-.portfolio{
-    background: white;
-    width: 100%;
-    padding: 2em;
-    padding: 0;
-    padding-bottom: 5em;
-    display: flex;
-    flex-direction: column;
-}
-
-.portfolio .portfolioProjects{
-    display: flex;
-    justify-content: space-between;
-    padding-bottom: 5em;
-    padding-bottom: 0;
-}
-
-.portfolioProjects > div, .portfolioGames > div{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-right: 1em;
-}
-
-.portfolioProjects img{
-    width: 100%;
+img {
+    display: block;
+    max-width: 100%;
     height: auto;
 }
 
-.portfolio .portfolioGames {
+a:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+}
+
+.hero {
     display: flex;
-    justify-content: space-between; 
-}
-
-.portfolioGames img{
-    width: 100%;
-    height: auto;
-}
-
-.portfolio a{
-    text-decoration:underline;
-    text-transform: uppercase;
-    letter-spacing: 0.5em;
-    color: gray;
-    border: solid transparent 2em;
-    margin-left: 3em;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    padding: 4rem var(--page-padding) 5rem;
     text-align: center;
 }
 
-.portfolio a:hover, .portfolio a:focus{
+.hero-intro {
+    min-width: 0;
+    max-width: 46rem;
+}
+
+.hero-name {
+    margin: 0 0 1rem;
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.hero-title {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-size: clamp(1.5rem, 6.5vw, 4rem);
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+    text-transform: uppercase;
+}
+
+.hero-bio {
+    max-width: 36rem;
+    margin: 2rem auto 0;
+    font-size: clamp(0.875rem, 1.2vw, 1rem);
+    font-weight: 400;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.hero-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.hero-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: 3.5rem;
+    font-size: 1.6rem;
+    text-decoration: none;
+    color: var(--dark);
+    background-color: var(--icon-background);
+    border-radius: 50%;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.hero-icon:hover,
+.hero-icon:focus-visible {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+.hero-resume {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    height: 3.5rem;
+    padding: 0 0.6rem 0 1.25rem;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: var(--dark);
+    background-color: var(--icon-background);
+    border-radius: 1.75rem;
+}
+
+.hero-resume i {
+    font-size: 1.4rem;
+}
+
+.hero-resume a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    text-decoration: none;
+    color: white;
+    background-color: var(--dark);
+    border-radius: 50%;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.hero-resume a:hover,
+.hero-resume a:focus-visible {
+    color: var(--dark);
+    background-color: white;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 2rem;
+    padding: 0.85rem 1.5rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: white;
+    border: 2px solid white;
+    transition: color 0.2s, background-color 0.2s;
+}
+
+.hero-button i {
+    transition: transform 0.2s;
+}
+
+.hero-button:hover,
+.hero-button:focus-visible {
+    color: var(--dark);
+    background-color: white;
+}
+
+.hero-button:hover i,
+.hero-button:focus-visible i {
+    transform: translateX(4px);
+}
+
+.hero-menu {
+    width: 100%;
+    max-width: 24rem;
+    padding-top: 2rem;
+    border-top: 2px solid white;
+}
+
+.hero-menu h2 {
+    margin: 0 0 1rem;
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+.hero-menu ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.hero-menu li + li {
+    margin-top: 0.6rem;
+}
+
+.hero-menu a {
+    font-size: 0.95rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 0.2s;
+}
+
+.hero-menu a:hover,
+.hero-menu a:focus-visible {
+    color: white;
+}
+
+.portfolio {
+    position: relative;
+    flex-grow: 1;
+    padding: 4rem var(--page-padding) 5rem;
+    color: var(--dark);
+    background: white;
+}
+
+.portfolio::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    border-top: 2.25rem solid var(--dark);
+    border-right: 2.25rem solid transparent;
+    border-left: 2.25rem solid transparent;
+    transform: translateX(-50%);
+}
+
+.portfolio-group {
+    max-width: 90rem;
+    margin: 0 auto;
+}
+
+.portfolio-title {
+    margin: 0 0 2rem;
+    font-size: 1rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+    color: gray;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 4rem 3rem;
+}
+
+.portfolio-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.portfolio-card-image {
+    display: block;
+    width: 100%;
+}
+
+.portfolio-card-image img {
+    width: 100%;
+    transition: transform 0.3s;
+}
+
+.portfolio-card-image:hover img {
+    transform: scale(1.03);
+}
+
+.portfolio-card-title {
+    margin: 1rem 0 0;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3em;
+}
+
+.portfolio-card-description {
+    max-width: 34rem;
+    margin: 0.85rem 0 0;
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: var(--text-gray);
+}
+
+.portfolio-card-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.portfolio-card-tags li {
+    padding: 0.3rem 0.75rem;
+    font-size: 0.75rem;
+    color: var(--dark);
+    background-color: #ececec;
+    border-radius: 1rem;
+}
+
+.portfolio-card-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1.25rem;
+}
+
+.portfolio-card-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    text-decoration: underline;
+    text-underline-offset: 0.35em;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--text-gray);
+    transition: color 0.2s;
+}
+
+.portfolio-card-links a:hover,
+.portfolio-card-links a:focus-visible {
     color: black;
 }
 
-footer {
-    background-color: #333333; 
-    color: white; 
-    padding: 1em 0; 
+.portfolio-card-links a:focus-visible {
+    outline-color: var(--dark);
+}
+
+.footer {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
+    gap: 0.5rem;
+    padding: 1.5rem 1.25rem;
+    background-color: var(--dark);
 }
 
-footer div {
-    display: flex;
-    justify-content: center;
+.footer p {
+    margin: 0;
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--muted);
+}
+
+.footer a {
+    display: inline-flex;
     align-items: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+    text-decoration: none;
+    color: white;
 }
 
-footer p {
-    margin: 0; 
+.footer a:hover,
+.footer a:focus-visible {
+    text-decoration: underline;
 }
 
-/* Media Query para telas menores que 910px */
-@media (max-width: 910px) {
-    .mainDiv {
-        flex-direction: column;
+@media (min-width: 768px) {
+    .portfolio-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero {
+        flex-direction: row;
+        justify-content: space-between;
         align-items: center;
+        min-height: 70vh;
+        padding-block: 6rem;
+        text-align: left;
     }
 
-    .titleHeader{
-        margin: 4em 0 0 0;
-    }
-
-    .titleHeader #title1{
-        text-align: center;
-        font-size: 1.25em;
-        padding-bottom: 2em;
-    }
-
-    .titleHeader #title2{
-        text-align: center;
-        font-size: 2em;
-        
-    }
-
-    .titleHeader #title3{
-        text-align: center;
-        font-size: 2em;
-    }
-
-    .titleHeader #title4{
-        text-align: center;
-        font-size: 2em;
-    }
-
-    .titleHeader .lastLine{
-        padding-top: 2em;
-        text-align: center;
-        display: block;
-    }
-
-    .titleHeader .lastLine #p1{
-        padding-bottom: 3em;
-        width: 100%;
-    }
-
-    .menu {
-        margin-top: 2em;
+    .hero-bio {
         margin-left: 0;
-        margin-right: 0;
-        border-left: none;
-        border-top: 2px solid white;
-        padding-top: 1em;
-        text-align: center;
-        justify-content: ce;
     }
 
-    .menu ul{
-        padding: 0;
+    .hero-links {
+        justify-content: flex-start;
     }
 
-    .menu a{
-        color: white;
-    }
-
-    .portfolio .portfolioProjects {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .portfolio .portfolioGames {
-        flex-direction: column;
-        margin-top: 2em;
-        align-items: center;
-    }
-
-    .portfolioProjects > div,
-    .portfolioGames > div {
-        margin-bottom: 2em;
-    }
-
-    .portfolioProjects img,
-    .portfolioGames img {
-        width: 100%;
+    .hero-menu {
+        width: auto;
+        max-width: none;
+        padding: 1.5rem 0 1.5rem 2.5rem;
+        border-top: none;
+        border-left: 2px solid white;
     }
 }

@@ -1,74 +1,152 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LuigiNeryPortfolio</title>
+    <meta name="description" content="Luigi Nery, frontend developer. Frontend projects built with HTML, CSS and JavaScript.">
+    <title>Luigi Nery | Frontend Developer</title>
 
-    <link rel="stylesheet" href="normalize.css">
-    <link rel="stylesheet" href="style.css">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Luigi Nery | Frontend Developer">
+    <meta property="og:description" content="Frontend projects built with HTML, CSS and JavaScript.">
+    <meta property="og:image" content="images/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Luigi Nery, Frontend Developer">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&    display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
         integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="mainDiv">
-        <div class="titleHeader">
-            <h1 id="title1">Luigi Nery de Oliveira Silva</h1>
-            <h1 id="title2">Frontend Developer,</h1>
-            <h1 id="title3">Game Developer</h1>
-            <div class="lastLine">
-                <p id="p1">With experience in game development since 2020, I work in various areas of Game Design. Since 2024, I’ve been studying frontend development, driven by my passion for design and programming. I focus on creating interactive and visually engaging websites, using HTML, CSS, and JavaScript to bring my personal projects to life.</p>
-                <a href="https://www.linkedin.com/in/luigi-nery-96a816247/" target="_blank"><img src="images/linkedin.png" alt="linkedin"></a>
-                <a href="https://github.com/LuigiNery02?tab=overview&from=2024-07-01&to=2024-07-02" target="_blank"><img src="images/github.png" alt="github"></a>
-                <a href="pdf/CVResumeFrontendLuigiNery.pdf" target="_blank"><img src="images/documento.png" alt="document"></a>
-            </div>
+    <header class="hero">
+        <div class="hero-intro">
+            <p class="hero-name">Luigi Nery</p>
+            <h1 class="hero-title">Frontend Developer</h1>
+            <p class="hero-bio">I’ve been working in game development since 2020. In 2024 I started building for the web, where I bring the same mix of design and programming to interactive, visually engaging websites made with HTML, CSS and JavaScript.</p>
+            <ul class="hero-links">
+                <li>
+                    <a class="hero-icon" href="https://www.linkedin.com/in/luigi-nery-96a816247/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <li>
+                    <a class="hero-icon" href="https://github.com/LuigiNery02" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <li class="hero-resume">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <span class="hero-resume-label">Resume</span>
+                    <a href="pdf/CVResumeFrontendLuigiNery.pdf" target="_blank" rel="noopener noreferrer" hreflang="en" aria-label="Resume in English (PDF)">EN</a>
+                    <a href="pdf/Curr%C3%ADculoFrontEndLuigiNery.pdf" target="_blank" rel="noopener noreferrer" hreflang="pt-BR" aria-label="Resume in Portuguese (PDF)">PT</a>
+                </li>
+            </ul>
+            <a class="hero-button" href="#" target="_blank" rel="noopener noreferrer">
+                Game Portfolio
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
         </div>
 
-        <div class="menu">
+        <nav class="hero-menu" aria-labelledby="menu-title">
+            <h2 id="menu-title">Frontend Projects</h2>
             <ul>
-                <p>Frontend Projects</p>
-                <li><a href="https://luigineryproject11.netlify.app" target="_blank">Infusion</a></li>
-                <li><a href="https://luigineryproject10.netlify.app" target="_blank">Kenoji</a></li>
-                <li><a href="https://luigineryproject9.netlify.app" target="_blank">Ser Digital</a></li>
-                <li><a href="https://luigineryproject8.netlify.app" target="_blank">Range Hotels</a></li>
-                <li><a href="https://luigineryproject6.netlify.app" target="_blank">Gallery</a></li>
-                <li><a href="https://luigineryproject5.netlify.app" target="_blank">Login</a></li>
-                <li><a href="https://luigineryproject4.netlify.app" target="_blank">Aprenser</a></li>
-                <li><a href="https://mathcubeslandingpage.netlify.app" target="_blank">Math Cubes Landing Page</a></li>
+                <li><a href="https://luigineryproject11.netlify.app" target="_blank" rel="noopener noreferrer">Infusion</a></li>
+                <li><a href="https://luigineryproject9.netlify.app" target="_blank" rel="noopener noreferrer">Ser Digital</a></li>
+                <li><a href="https://luigineryproject8.netlify.app" target="_blank" rel="noopener noreferrer">Range Hotels</a></li>
+                <li><a href="https://mathcubeslandingpage.netlify.app" target="_blank" rel="noopener noreferrer">Math Cubes Landing Page</a></li>
+                <li><a href="https://luigineryproject4.netlify.app" target="_blank" rel="noopener noreferrer">Aprenser</a></li>
             </ul>
-        </div>
-    </div>
-    <div class="transition"></div>
-    <div class="portfolio">
-        <div class="portfolioProjects">
-            <div>
-                <img src="images/p1.png" alt="p1">
-                <a href="https://luigineryproject11.netlify.app" target="_blank">Infusion</a>
+        </nav>
+    </header>
+
+    <main class="portfolio">
+        <section class="portfolio-group" aria-labelledby="featured-title">
+            <h2 id="featured-title" class="portfolio-title">Featured Projects</h2>
+            <div class="portfolio-grid">
+                <article class="portfolio-card">
+                    <a class="portfolio-card-image" href="https://luigineryproject11.netlify.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="images/featured-project-infusion.webp" alt="" width="1920" height="1080" loading="lazy">
+                    </a>
+                    <h3 class="portfolio-card-title">Infusion</h3>
+                    <p class="portfolio-card-description">The final project of my frontend course: a responsive business website with an image carousel and a mobile menu built in JavaScript.</p>
+                    <ul class="portfolio-card-tags" aria-label="Technologies">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ul>
+                    <div class="portfolio-card-links">
+                        <a href="https://luigineryproject11.netlify.app" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Site</a>
+                        <a href="https://github.com/LuigiNery02/Infusion" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card">
+                    <a class="portfolio-card-image" href="https://luigineryproject9.netlify.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="images/featured-project-ser-digital.webp" alt="" width="1920" height="1080" loading="lazy">
+                    </a>
+                    <h3 class="portfolio-card-title">Ser Digital</h3>
+                    <p class="portfolio-card-description">A project from my frontend course: a landing page for a fictional digital agency, built from a Figma layout and adapted to desktops, tablets and phones using only HTML and CSS.</p>
+                    <ul class="portfolio-card-tags" aria-label="Technologies">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                    <div class="portfolio-card-links">
+                        <a href="https://luigineryproject9.netlify.app" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Site</a>
+                        <a href="https://github.com/LuigiNery02/Ser-Digital" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card">
+                    <a class="portfolio-card-image" href="https://luigineryproject8.netlify.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="images/featured-project-range-hotels.webp" alt="" width="1920" height="1080" loading="lazy">
+                    </a>
+                    <h3 class="portfolio-card-title">Range Hotels</h3>
+                    <p class="portfolio-card-description">A project from my frontend course: a website for a fictional hotel, and my first layout that adapts to desktops, tablets and phones.</p>
+                    <ul class="portfolio-card-tags" aria-label="Technologies">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                    <div class="portfolio-card-links">
+                        <a href="https://luigineryproject8.netlify.app" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Site</a>
+                        <a href="https://github.com/LuigiNery02/Range-Hotels" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+                    </div>
+                </article>
+
+                <article class="portfolio-card">
+                    <a class="portfolio-card-image" href="https://mathcubeslandingpage.netlify.app" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <img src="images/featured-project-math-cubes.webp" alt="" width="1920" height="1080" loading="lazy">
+                    </a>
+                    <h3 class="portfolio-card-title">Math Cubes Landing Page</h3>
+                    <p class="portfolio-card-description">The landing page for Math Cubes, my mobile game, leading players to download it on Google Play.</p>
+                    <ul class="portfolio-card-tags" aria-label="Technologies">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                    <div class="portfolio-card-links">
+                        <a href="https://mathcubeslandingpage.netlify.app" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>Live Site</a>
+                        <a href="https://github.com/LuigiNery02/MathCubesLandingPage" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i>Code</a>
+                    </div>
+                </article>
             </div>
-            <div>
-                <img src="images/p2.png" alt="p2">
-                <a href="https://luigineryproject9.netlify.app" target="_blank">Ser Digital</a>
-            </div>
-        </div>
-        <div class="portfolioGames">
-            <div>
-                <img src="images/p3.png" alt="p3">
-                <a href="https://luiginery.itch.io/novaheights" target="_blank">Nova Heights</a>
-            </div>
-            <div>
-                <img src="images/p4.png" alt="p4">
-                <a href="https://play.google.com/store/apps/details?id=com.luigigames.mathcubes" target="_blank">Math Cubes</a>
-            </div>
-        </div>
-    </div>
-    <footer>
-        <div>
-            <p>luiginerysilva@outlook.com</p>
-        </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="mailto:luiginerysilva@outlook.com">
+            <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+            luiginerysilva@outlook.com
+        </a>
+        <p>© 2026 Luigi Nery</p>
     </footer>
 </body>
 </html>
